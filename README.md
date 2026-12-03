@@ -6,7 +6,7 @@
 
 <div align="center">
   <h1>
-    <img src="https://readme-typing-svg.demolab.com?  font=Fira+Code&size=32&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Pedro+Odake!;Desenvolvedor+Backend;Java+%2B+Spring+Boot;Python+%2B+Django+%2B+FastAPI;Cloud+Computing+%7C+AWS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Pedro+Odake!;Desenvolvedor+Backend;Java+%2B+Spring+Boot;Python+%2B+Django+%2B+FastAPI;Cloud+Computing+%7C+AWS" alt="Typing SVG" />
   </h1>
   </h1>
   <h3>
