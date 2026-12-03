@@ -6,7 +6,8 @@
 
 <div align="center">
   <h1>
-    <img src="https://readme-typing-svg.demolab.com?    font=Fira+Code&size=32&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Pedro+Odake!;Desenvolvedor+Backend;Java+%2B+Spring+Boot;Python+%2B+Django+%2B+FastAPI;Cloud+Computing+%7C+AWS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?  font=Fira+Code&size=32&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Pedro+Odake!;Desenvolvedor+Backend;Java+%2B+Spring+Boot;Python+%2B+Django+%2B+FastAPI;Cloud+Computing+%7C+AWS" alt="Typing SVG" />
+  </h1>
   </h1>
   <h3>
     Estudante de Desenvolvimento de Software Multiplataforma na FATEC Zona Leste, com formação técnica em Desenvolvimento de Sistemas pelo SENAI. Desenvolvedor com foco em Backend, especialmente Java e Spring Boot, com experiência no desenvolvimento de APIs REST, integração com serviços externos, bancos de dados relacionais e deploy de aplicações. Também possuo conhecimentos em Python, Django e FastAPI. Tenho grande interesse em Cloud Computing e no ecossistema AWS, buscando aplicar tecnologias em nuvem na construção de soluções modernas, escaláveis e eficientes.
